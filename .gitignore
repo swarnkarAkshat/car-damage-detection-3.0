@@ -199,3 +199,7 @@ venv/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Dataset folder
+Resources_ModelTraining_CNN/
+dataset/
