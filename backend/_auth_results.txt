@@ -1,0 +1,3 @@
+REGISTER: OK 200 {"id":6,"username":"akshat2","email":"akshat2@test.com"}
+LOGIN: OK token=eyJhbGciOiJIUzI1NiIs...
+ME: OK {"id":6,"username":"akshat2","email":"akshat2@test.com"}
