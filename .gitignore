@@ -203,3 +203,5 @@ Thumbs.db
 # Dataset folder
 Resources_ModelTraining_CNN/
 dataset/
+*.pth
+.env
