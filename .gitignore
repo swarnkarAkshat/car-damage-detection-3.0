@@ -174,3 +174,28 @@ frontend/dist/
 tmp/
 temp/
 .gemini/
+
+
+# Environment variables (API keys)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Model files (BIG FILES — avoid push errors)
+*.pth
+*.pkl
+*.h5
+
+# Logs / temp files
+*.log
+*.txt
+
+# OS files
+.DS_Store
+Thumbs.db
